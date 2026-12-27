@@ -193,7 +193,7 @@ GameObject:
   - component: {fileID: 168978835}
   - component: {fileID: 168978836}
   m_Layer: 0
-  m_Name: Border_right
+  m_Name: Border_left
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -386,6 +386,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 252281979}
+  - component: {fileID: 252281980}
   m_Layer: 0
   m_Name: Borders
   m_TagString: Untagged
@@ -1645,7 +1646,7 @@ GameObject:
   - component: {fileID: 1690774245}
   - component: {fileID: 1690774246}
   m_Layer: 0
-  m_Name: Border_left
+  m_Name: Border_right
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1933,3 +1934,20 @@ SceneRoots:
   - {fileID: 1845192388}
   - {fileID: 427018634}
   - {fileID: 893698023}
+--- !u!114 &252281980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 252281978}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e49e30fd9e08f073bf53e8b8d207049, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScreenBorders
+  top: {fileID: 563514333}
+  bottom: {fileID: 1022194802}
+  left: {fileID: 168978834}
+  right: {fileID: 1690774244}
+  thickness: 0

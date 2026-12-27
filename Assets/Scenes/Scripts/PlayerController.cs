@@ -39,13 +39,11 @@ public class PlayerController : MonoBehaviour
 
             elapsedTime += Time.deltaTime;
             score = Mathf.FloorToInt(elapsedTime * scoreMultiplier);
-           Debug.Log("Score: " + score);
            scoreText.text = "Score: " + score;
 
         if (Mouse.current.leftButton.isPressed)
          {
             Vector3 mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.value);     
-             Debug.Log("Mouse position: " + mousePos);
                     Vector2 direction = (mousePos - transform.position).normalized;
              transform.up = direction;
              rb.AddForce(direction * thrustForce);
